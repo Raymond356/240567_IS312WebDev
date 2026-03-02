@@ -55,14 +55,14 @@ body {
 /* LEFT SIDEBAR */
 .sidebar-left {
     grid-area: sidebar-left;
-    background-color: #f7f5f5;
+    background-color: white;
     padding: 20px;
 }
 
 /* RIGHT SIDEBAR */
 .sidebar-right {
     grid-area: sidebar-right;
-    background-color: #f2f2f2;
+    background-color: white;
     padding: 20px;
 }
 
