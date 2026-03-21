@@ -1,0 +1,43 @@
+<!--
+Author: Raymond Bonaven
+Date: 20 March 2026
+Unit: IS312
+-->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Program</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        function checkForm() {
+            let code = document.forms["form"]["ProgramCode"].value;
+            let name = document.forms["form"]["ProgramName"].value;
+
+            if (code == "" || name == "") {
+                alert("Fields must be fill as required!");
+                return false;
+            }
+        }
+    </script>
+</head>
+
+<body>
+
+<h2>Add New Program</h2>
+
+<form name="form" action="add-newprogram.php" method="POST" onsubmit="return checkForm()">
+
+    <labe>Program Code:</labe>
+    <input type="text" name="ProgramCode">
+
+    <labe>Program Name:</labe>
+    <input type="text" name="ProgramName">
+
+    <button type="submit">Submit</button>
+
+</form>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+/*
+Author: Raymond Bonaven
+Unit: IS312
+*/
+
+body {
+    font-family: Arial;
+    background-color: #f0f0f0;
+}
+
+h1, h2 {
+    text-align: center;
+
+}
+
+/* Menu */
+ul {
+    list-style: none;
+    text-align: center;
+    padding: 0;
+    margin: 20px;
+}
+
+li {
+    margin: 15px 0;
+}
+
+/* Links as buttons */
+a {
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+    background-color: #007BFF;
+    padding: 10px 20px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+a:hover {
+    background-color: #0056b3;
+}
+
+/* Form */
+form {
+    width: 300px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background: blue;
+    color: white;
+    border: none;
+}
+/* Table */
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: blue;
+    color: white;
+}
